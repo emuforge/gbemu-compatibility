@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "gbemu",
+  "system": "gb",
+  "system_name": "Game Boy / Game Boy Color",
+  "about": "A Game Boy and Game Boy Color emulator in Rust, ported from SameBoy, with its own boot programs.",
+  "source": "emuforge/gbemu",
+  "docs": "/gbemu/",
+  "media": "/gbemu-compatibility/"
+}
