@@ -1,0 +1,5 @@
+{"schema":2,"id":"2026-12-07-t171331-828ec9688dab-linux-x86_64","date":"2026-12-07","time":"17:13:31","emulator":"gbemu","commit":"828ec9688dab","host":{"os":"linux","arch":"x86_64","cpu":"AMD Ryzen 9 5950X 16-Core Processor","gpu":"not used"},"runs":[
+{"title":"007-the-world-is-not-enough","release":"usa-europe-dd6e952b","backend":"interpreter","method":"person","stage":"in-game","outcome":"running","seconds":64.9,"first_picture":2.0,"scenes":0,"vouched":"person","pictures":0},
+{"title":"102-dalmatians-puppies-to-the-rescue","release":"usa-europe-9f0f45d8","backend":"interpreter","method":"person","stage":"in-game","outcome":"running","seconds":31.2,"first_picture":1.0,"scenes":0,"vouched":"person","pictures":0},
+{"title":"3-choume-no-tama-tama-and-friends-3-choume-obake-panic","release":"japan-0982bcc8","backend":"interpreter","method":"person","stage":"in-game","outcome":"running","seconds":81.7,"first_picture":2.0,"scenes":0,"vouched":"person","pictures":0}
+]}
